@@ -1,0 +1,521 @@
+﻿product_id,product_name,category,brand,unit_price,unit_cost,product_status
+1,Aster Smartphone 01,Electronics,Aster,35682.3,28812.68,Active
+2,Nova Smartphone 02,Electronics,Nova,40082.46,26903.07,Discontinued
+3,Vertex Smartphone 03,Electronics,Vertex,42778.39,25818.32,Active
+4,UrbanLeaf Smartphone 04,Electronics,UrbanLeaf,36792.34,28222.22,Active
+5,PrimeWorks Smartphone 05,Electronics,PrimeWorks,25316.75,17486.73,Discontinued
+6,BluePeak Smartphone 06,Electronics,BluePeak,32320.45,19506.04,Discontinued
+7,Crest Smartphone 07,Electronics,Crest,5352.55,3951.09,Active
+8,Nimbus Smartphone 08,Electronics,Nimbus,348.31,209.25,Active
+9,Aster Smartphone 09,Electronics,Aster,24759.15,15031.84,Active
+10,Nova Smartphone 10,Electronics,Nova,2298.57,1231.6,Active
+11,Vertex Smartphone 11,Electronics,Vertex,37027.28,27120.77,Discontinued
+12,UrbanLeaf Smartphone 12,Electronics,UrbanLeaf,5036.53,3463.57,Active
+13,PrimeWorks Smartphone 13,Electronics,PrimeWorks,5653.37,4351.66,Active
+14,BluePeak Smartphone 14,Electronics,BluePeak,20702.81,15437.73,Active
+15,Crest Smartphone 15,Electronics,Crest,5072.52,3149.63,Active
+16,Nimbus Smartphone 16,Electronics,Nimbus,34803.5,22036.59,Active
+17,Aster Smartphone 17,Electronics,Aster,43382.5,20887.58,Active
+18,Nova Smartphone 18,Electronics,Nova,25006.88,15683.2,Discontinued
+19,Vertex Smartphone 19,Electronics,Vertex,41615.6,31027.25,Active
+20,UrbanLeaf Smartphone 20,Electronics,UrbanLeaf,31208.84,16822.85,Active
+21,PrimeWorks Laptop 01,Electronics,PrimeWorks,4884.04,3436.2,Active
+22,BluePeak Laptop 02,Electronics,BluePeak,22808.93,13931.36,Active
+23,Crest Laptop 03,Electronics,Crest,12493.42,10089.96,Active
+24,Nimbus Laptop 04,Electronics,Nimbus,20514.85,10777.4,Discontinued
+25,Aster Laptop 05,Electronics,Aster,27212.97,21263.9,Active
+26,Nova Laptop 06,Electronics,Nova,37977.58,25302.72,Active
+27,Vertex Laptop 07,Electronics,Vertex,32106.38,25623.27,Active
+28,UrbanLeaf Laptop 08,Electronics,UrbanLeaf,9239.79,6395.94,Active
+29,PrimeWorks Laptop 09,Electronics,PrimeWorks,30975.86,24570.21,Active
+30,BluePeak Laptop 10,Electronics,BluePeak,44164.76,30960.79,Active
+31,Crest Laptop 11,Electronics,Crest,22799.23,16325.76,Active
+32,Nimbus Laptop 12,Electronics,Nimbus,32038.28,23665.51,Discontinued
+33,Aster Laptop 13,Electronics,Aster,26330.58,21077.87,Discontinued
+34,Nova Laptop 14,Electronics,Nova,30422.4,23848.56,Active
+35,Vertex Laptop 15,Electronics,Vertex,39517.11,24643.32,Active
+36,UrbanLeaf Laptop 16,Electronics,UrbanLeaf,23642.17,11551.39,Active
+37,PrimeWorks Laptop 17,Electronics,PrimeWorks,2624.66,1310.35,Active
+38,BluePeak Laptop 18,Electronics,BluePeak,33820.78,18084.58,Active
+39,Crest Laptop 19,Electronics,Crest,30831.72,16334.2,Active
+40,Nimbus Laptop 20,Electronics,Nimbus,31154.12,18080.22,Active
+41,Aster Headphones 01,Electronics,Aster,16301.04,10332.94,Active
+42,Nova Headphones 02,Electronics,Nova,33472.97,22454.74,Active
+43,Vertex Headphones 03,Electronics,Vertex,23113.77,17356.67,Active
+44,UrbanLeaf Headphones 04,Electronics,UrbanLeaf,31258.89,15503.57,Discontinued
+45,PrimeWorks Headphones 05,Electronics,PrimeWorks,17593.07,14167.32,Active
+46,BluePeak Headphones 06,Electronics,BluePeak,43471.04,21661.3,Active
+47,Crest Headphones 07,Electronics,Crest,9338.15,7240.89,Discontinued
+48,Nimbus Headphones 08,Electronics,Nimbus,37391.76,29535.95,Active
+49,Aster Headphones 09,Electronics,Aster,34041.07,22666.22,Active
+50,Nova Headphones 10,Electronics,Nova,34982.57,28260.97,Active
+51,Vertex Headphones 11,Electronics,Vertex,20334.47,16559.87,Active
+52,UrbanLeaf Headphones 12,Electronics,UrbanLeaf,8617.2,4645.45,Active
+53,PrimeWorks Headphones 13,Electronics,PrimeWorks,17129.62,10717.88,Active
+54,BluePeak Headphones 14,Electronics,BluePeak,6070.48,4119.16,Active
+55,Crest Headphones 15,Electronics,Crest,502.62,320.95,Active
+56,Nimbus Headphones 16,Electronics,Nimbus,2037.34,1621.18,Active
+57,Aster Headphones 17,Electronics,Aster,34871.33,24152.74,Active
+58,Nova Headphones 18,Electronics,Nova,22202.15,14980.02,Active
+59,Vertex Headphones 19,Electronics,Vertex,3511.42,2530.37,Active
+60,UrbanLeaf Headphones 20,Electronics,UrbanLeaf,43075.2,28300.67,Active
+61,PrimeWorks Monitor 01,Electronics,PrimeWorks,18862.92,12498.42,Active
+62,BluePeak Monitor 02,Electronics,BluePeak,15885.78,12396.55,Active
+63,Crest Monitor 03,Electronics,Crest,15065.23,8735.05,Discontinued
+64,Nimbus Monitor 04,Electronics,Nimbus,44849.24,34087.85,Active
+65,Aster Monitor 05,Electronics,Aster,5383.81,3217.59,Active
+66,Nova Monitor 06,Electronics,Nova,40726.22,28046.45,Active
+67,Vertex Monitor 07,Electronics,Vertex,43160.63,30733.28,Active
+68,UrbanLeaf Monitor 08,Electronics,UrbanLeaf,17316.42,12999.61,Active
+69,PrimeWorks Monitor 09,Electronics,PrimeWorks,17517.95,11626.33,Active
+70,BluePeak Monitor 10,Electronics,BluePeak,1355.58,888.9,Active
+71,Crest Monitor 11,Electronics,Crest,23265.33,15191.56,Discontinued
+72,Nimbus Monitor 12,Electronics,Nimbus,2212.36,1737.62,Active
+73,Aster Monitor 13,Electronics,Aster,14584.0,7408.63,Active
+74,Nova Monitor 14,Electronics,Nova,7740.92,6232.48,Active
+75,Vertex Monitor 15,Electronics,Vertex,28305.26,15615.04,Active
+76,UrbanLeaf Monitor 16,Electronics,UrbanLeaf,38956.55,24317.89,Active
+77,PrimeWorks Monitor 17,Electronics,PrimeWorks,9449.69,7198.53,Discontinued
+78,BluePeak Monitor 18,Electronics,BluePeak,29183.61,23332.74,Active
+79,Crest Monitor 19,Electronics,Crest,1312.94,950.22,Active
+80,Nimbus Monitor 20,Electronics,Nimbus,4166.56,2076.83,Active
+81,Aster Keyboard 01,Electronics,Aster,25224.27,17038.67,Active
+82,Nova Keyboard 02,Electronics,Nova,41016.65,25372.7,Discontinued
+83,Vertex Keyboard 03,Electronics,Vertex,28452.22,17846.04,Active
+84,UrbanLeaf Keyboard 04,Electronics,UrbanLeaf,17680.21,9197.67,Active
+85,PrimeWorks Keyboard 05,Electronics,PrimeWorks,28953.67,19984.95,Active
+86,BluePeak Keyboard 06,Electronics,BluePeak,31614.47,15955.2,Active
+87,Crest Keyboard 07,Electronics,Crest,13220.19,9428.62,Active
+88,Nimbus Keyboard 08,Electronics,Nimbus,12847.91,10215.05,Discontinued
+89,Aster Keyboard 09,Electronics,Aster,17931.32,12635.23,Discontinued
+90,Nova Keyboard 10,Electronics,Nova,7245.48,4019.46,Discontinued
+91,Vertex Keyboard 11,Electronics,Vertex,35905.48,27604.81,Active
+92,UrbanLeaf Keyboard 12,Electronics,UrbanLeaf,43216.01,22860.65,Active
+93,PrimeWorks Keyboard 13,Electronics,PrimeWorks,43093.28,20848.14,Active
+94,BluePeak Keyboard 14,Electronics,BluePeak,5764.77,2776.95,Discontinued
+95,Crest Keyboard 15,Electronics,Crest,24287.55,19477.96,Active
+96,Nimbus Keyboard 16,Electronics,Nimbus,9649.87,7064.54,Active
+97,Aster Keyboard 17,Electronics,Aster,9725.23,7662.64,Active
+98,Nova Keyboard 18,Electronics,Nova,7452.71,4136.76,Active
+99,Vertex Keyboard 19,Electronics,Vertex,8946.1,4845.76,Active
+100,UrbanLeaf Keyboard 20,Electronics,UrbanLeaf,38349.6,30564.85,Discontinued
+101,PrimeWorks Mouse 01,Electronics,PrimeWorks,29099.18,14691.28,Active
+102,BluePeak Mouse 02,Electronics,BluePeak,11468.27,6274.54,Discontinued
+103,Crest Mouse 03,Electronics,Crest,42831.41,25759.97,Active
+104,Nimbus Mouse 04,Electronics,Nimbus,4727.02,3264.65,Active
+105,Aster Mouse 05,Electronics,Aster,14470.92,9163.27,Active
+106,Nova Mouse 06,Electronics,Nova,31282.25,16636.35,Active
+107,Vertex Mouse 07,Electronics,Vertex,36394.56,29331.98,Active
+108,UrbanLeaf Mouse 08,Electronics,UrbanLeaf,466.23,262.81,Active
+109,PrimeWorks Mouse 09,Electronics,PrimeWorks,32120.91,22416.7,Active
+110,BluePeak Mouse 10,Electronics,BluePeak,37844.93,19893.72,Active
+111,Crest Mouse 11,Electronics,Crest,39535.39,25198.61,Active
+112,Nimbus Mouse 12,Electronics,Nimbus,34920.82,22543.84,Active
+113,Aster Mouse 13,Electronics,Aster,8115.71,5569.43,Active
+114,Nova Mouse 14,Electronics,Nova,38677.44,20406.24,Active
+115,Vertex Mouse 15,Electronics,Vertex,12029.75,9399.5,Active
+116,UrbanLeaf Mouse 16,Electronics,UrbanLeaf,32802.29,25694.55,Active
+117,PrimeWorks Mouse 17,Electronics,PrimeWorks,36615.75,24782.5,Active
+118,BluePeak Mouse 18,Electronics,BluePeak,40807.09,27240.44,Discontinued
+119,Crest Mouse 19,Electronics,Crest,29512.39,15657.36,Discontinued
+120,Nimbus Mouse 20,Electronics,Nimbus,10242.97,7605.7,Active
+121,Aster Mixer 01,Home & Kitchen,Aster,6241.19,4059.16,Active
+122,Nova Mixer 02,Home & Kitchen,Nova,18006.14,11717.26,Active
+123,Vertex Mixer 03,Home & Kitchen,Vertex,38197.19,28809.22,Active
+124,UrbanLeaf Mixer 04,Home & Kitchen,UrbanLeaf,34134.97,18013.91,Active
+125,PrimeWorks Mixer 05,Home & Kitchen,PrimeWorks,8266.75,6634.58,Active
+126,BluePeak Mixer 06,Home & Kitchen,BluePeak,33182.41,21382.45,Active
+127,Crest Mixer 07,Home & Kitchen,Crest,2058.79,1521.24,Active
+128,Nimbus Mixer 08,Home & Kitchen,Nimbus,3063.04,1855.0,Active
+129,Aster Mixer 09,Home & Kitchen,Aster,30169.21,19793.44,Active
+130,Nova Mixer 10,Home & Kitchen,Nova,17617.17,13954.33,Active
+131,Vertex Mixer 11,Home & Kitchen,Vertex,2035.74,1426.03,Active
+132,UrbanLeaf Mixer 12,Home & Kitchen,UrbanLeaf,31742.2,20863.09,Active
+133,PrimeWorks Mixer 13,Home & Kitchen,PrimeWorks,37610.53,21420.23,Active
+134,BluePeak Mixer 14,Home & Kitchen,BluePeak,17105.52,10412.07,Active
+135,Crest Mixer 15,Home & Kitchen,Crest,23370.66,14208.23,Active
+136,Nimbus Mixer 16,Home & Kitchen,Nimbus,23357.64,14014.24,Active
+137,Aster Mixer 17,Home & Kitchen,Aster,22037.05,14190.04,Active
+138,Nova Mixer 18,Home & Kitchen,Nova,22707.21,11972.36,Active
+139,Vertex Mixer 19,Home & Kitchen,Vertex,10542.09,6904.48,Active
+140,UrbanLeaf Mixer 20,Home & Kitchen,UrbanLeaf,9715.39,5280.78,Active
+141,PrimeWorks Cookware 01,Home & Kitchen,PrimeWorks,27190.41,20603.93,Active
+142,BluePeak Cookware 02,Home & Kitchen,BluePeak,18803.96,11137.14,Active
+143,Crest Cookware 03,Home & Kitchen,Crest,21797.87,14011.6,Active
+144,Nimbus Cookware 04,Home & Kitchen,Nimbus,26687.89,18683.34,Discontinued
+145,Aster Cookware 05,Home & Kitchen,Aster,1254.46,620.54,Active
+146,Nova Cookware 06,Home & Kitchen,Nova,6278.9,4108.28,Active
+147,Vertex Cookware 07,Home & Kitchen,Vertex,2752.06,1562.64,Active
+148,UrbanLeaf Cookware 08,Home & Kitchen,UrbanLeaf,23369.67,14439.07,Active
+149,PrimeWorks Cookware 09,Home & Kitchen,PrimeWorks,39563.28,28782.73,Active
+150,BluePeak Cookware 10,Home & Kitchen,BluePeak,42639.61,23607.07,Discontinued
+151,Crest Cookware 11,Home & Kitchen,Crest,39061.78,21014.95,Discontinued
+152,Nimbus Cookware 12,Home & Kitchen,Nimbus,27137.53,20357.75,Active
+153,Aster Cookware 13,Home & Kitchen,Aster,28138.73,18393.55,Active
+154,Nova Cookware 14,Home & Kitchen,Nova,32657.36,19480.38,Discontinued
+155,Vertex Cookware 15,Home & Kitchen,Vertex,26944.87,13564.22,Discontinued
+156,UrbanLeaf Cookware 16,Home & Kitchen,UrbanLeaf,17499.42,9045.69,Active
+157,PrimeWorks Cookware 17,Home & Kitchen,PrimeWorks,23641.33,18657.15,Discontinued
+158,BluePeak Cookware 18,Home & Kitchen,BluePeak,37236.51,25539.54,Active
+159,Crest Cookware 19,Home & Kitchen,Crest,21545.15,14844.92,Active
+160,Nimbus Cookware 20,Home & Kitchen,Nimbus,39529.43,26116.55,Active
+161,Aster Bedsheet 01,Home & Kitchen,Aster,4420.25,3112.71,Active
+162,Nova Bedsheet 02,Home & Kitchen,Nova,40389.36,30027.71,Discontinued
+163,Vertex Bedsheet 03,Home & Kitchen,Vertex,23611.48,14306.86,Active
+164,UrbanLeaf Bedsheet 04,Home & Kitchen,UrbanLeaf,31469.52,19695.05,Discontinued
+165,PrimeWorks Bedsheet 05,Home & Kitchen,PrimeWorks,35582.61,21691.89,Active
+166,BluePeak Bedsheet 06,Home & Kitchen,BluePeak,19290.65,10928.85,Active
+167,Crest Bedsheet 07,Home & Kitchen,Crest,40976.32,20836.38,Discontinued
+168,Nimbus Bedsheet 08,Home & Kitchen,Nimbus,11786.77,5679.57,Active
+169,Aster Bedsheet 09,Home & Kitchen,Aster,26114.92,13581.37,Active
+170,Nova Bedsheet 10,Home & Kitchen,Nova,17032.59,9365.24,Active
+171,Vertex Bedsheet 11,Home & Kitchen,Vertex,18545.82,9574.06,Discontinued
+172,UrbanLeaf Bedsheet 12,Home & Kitchen,UrbanLeaf,29408.02,16651.85,Discontinued
+173,PrimeWorks Bedsheet 13,Home & Kitchen,PrimeWorks,25518.99,17558.07,Discontinued
+174,BluePeak Bedsheet 14,Home & Kitchen,BluePeak,34034.99,21118.63,Discontinued
+175,Crest Bedsheet 15,Home & Kitchen,Crest,8247.7,5526.72,Discontinued
+176,Nimbus Bedsheet 16,Home & Kitchen,Nimbus,11606.55,6781.27,Active
+177,Aster Bedsheet 17,Home & Kitchen,Aster,34895.2,21473.25,Active
+178,Nova Bedsheet 18,Home & Kitchen,Nova,38511.2,27117.9,Active
+179,Vertex Bedsheet 19,Home & Kitchen,Vertex,20235.12,14524.08,Active
+180,UrbanLeaf Bedsheet 20,Home & Kitchen,UrbanLeaf,4737.47,3092.79,Active
+181,PrimeWorks Vacuum Cleaner 01,Home & Kitchen,PrimeWorks,36088.2,24856.42,Active
+182,BluePeak Vacuum Cleaner 02,Home & Kitchen,BluePeak,7443.03,6013.63,Active
+183,Crest Vacuum Cleaner 03,Home & Kitchen,Crest,36245.53,27543.23,Discontinued
+184,Nimbus Vacuum Cleaner 04,Home & Kitchen,Nimbus,41682.32,26177.68,Active
+185,Aster Vacuum Cleaner 05,Home & Kitchen,Aster,12023.37,7287.17,Active
+186,Nova Vacuum Cleaner 06,Home & Kitchen,Nova,32671.14,26020.37,Discontinued
+187,Vertex Vacuum Cleaner 07,Home & Kitchen,Vertex,27724.96,18219.23,Active
+188,UrbanLeaf Vacuum Cleaner 08,Home & Kitchen,UrbanLeaf,42570.78,32306.02,Discontinued
+189,PrimeWorks Vacuum Cleaner 09,Home & Kitchen,PrimeWorks,19894.0,10913.46,Active
+190,BluePeak Vacuum Cleaner 10,Home & Kitchen,BluePeak,8964.91,6692.72,Active
+191,Crest Vacuum Cleaner 11,Home & Kitchen,Crest,27779.75,19700.52,Active
+192,Nimbus Vacuum Cleaner 12,Home & Kitchen,Nimbus,10956.73,5260.3,Active
+193,Aster Vacuum Cleaner 13,Home & Kitchen,Aster,4136.22,2373.44,Discontinued
+194,Nova Vacuum Cleaner 14,Home & Kitchen,Nova,16052.46,9861.81,Active
+195,Vertex Vacuum Cleaner 15,Home & Kitchen,Vertex,23418.99,17108.85,Active
+196,UrbanLeaf Vacuum Cleaner 16,Home & Kitchen,UrbanLeaf,41383.19,27596.86,Active
+197,PrimeWorks Vacuum Cleaner 17,Home & Kitchen,PrimeWorks,15799.51,11964.57,Active
+198,BluePeak Vacuum Cleaner 18,Home & Kitchen,BluePeak,27384.76,14955.87,Discontinued
+199,Crest Vacuum Cleaner 19,Home & Kitchen,Crest,25977.08,14775.15,Discontinued
+200,Nimbus Vacuum Cleaner 20,Home & Kitchen,Nimbus,22904.15,15344.28,Active
+201,Aster Storage Box 01,Home & Kitchen,Aster,15463.47,8037.65,Active
+202,Nova Storage Box 02,Home & Kitchen,Nova,39456.06,29847.33,Active
+203,Vertex Storage Box 03,Home & Kitchen,Vertex,31315.09,25316.96,Discontinued
+204,UrbanLeaf Storage Box 04,Home & Kitchen,UrbanLeaf,34706.03,25597.12,Discontinued
+205,PrimeWorks Storage Box 05,Home & Kitchen,PrimeWorks,30751.36,24134.22,Active
+206,BluePeak Storage Box 06,Home & Kitchen,BluePeak,21818.16,12385.27,Discontinued
+207,Crest Storage Box 07,Home & Kitchen,Crest,28606.37,23400.79,Active
+208,Nimbus Storage Box 08,Home & Kitchen,Nimbus,36057.22,22363.58,Active
+209,Aster Storage Box 09,Home & Kitchen,Aster,23363.56,11291.75,Active
+210,Nova Storage Box 10,Home & Kitchen,Nova,11359.53,5811.8,Active
+211,Vertex Storage Box 11,Home & Kitchen,Vertex,3652.29,2909.69,Discontinued
+212,UrbanLeaf Storage Box 12,Home & Kitchen,UrbanLeaf,14295.81,7924.35,Active
+213,PrimeWorks Storage Box 13,Home & Kitchen,PrimeWorks,8429.6,6184.74,Active
+214,BluePeak Storage Box 14,Home & Kitchen,BluePeak,22580.22,12371.4,Active
+215,Crest Storage Box 15,Home & Kitchen,Crest,39305.23,21629.85,Active
+216,Nimbus Storage Box 16,Home & Kitchen,Nimbus,37613.59,28750.09,Active
+217,Aster Storage Box 17,Home & Kitchen,Aster,7230.8,3733.08,Active
+218,Nova Storage Box 18,Home & Kitchen,Nova,30492.59,21514.48,Active
+219,Vertex Storage Box 19,Home & Kitchen,Vertex,34449.93,22878.24,Active
+220,UrbanLeaf Storage Box 20,Home & Kitchen,UrbanLeaf,38198.47,23156.17,Active
+221,PrimeWorks T-Shirt 01,Fashion,PrimeWorks,22282.23,18160.53,Active
+222,BluePeak T-Shirt 02,Fashion,BluePeak,22213.54,18097.24,Active
+223,Crest T-Shirt 03,Fashion,Crest,18055.11,13271.55,Active
+224,Nimbus T-Shirt 04,Fashion,Nimbus,2673.13,2009.53,Discontinued
+225,Aster T-Shirt 05,Fashion,Aster,42299.54,20772.09,Active
+226,Nova T-Shirt 06,Fashion,Nova,17868.83,12746.82,Active
+227,Vertex T-Shirt 07,Fashion,Vertex,20709.52,10788.11,Discontinued
+228,UrbanLeaf T-Shirt 08,Fashion,UrbanLeaf,14375.39,6941.33,Active
+229,PrimeWorks T-Shirt 09,Fashion,PrimeWorks,17229.4,8860.29,Active
+230,BluePeak T-Shirt 10,Fashion,BluePeak,27671.82,15725.85,Active
+231,Crest T-Shirt 11,Fashion,Crest,10861.98,6954.46,Active
+232,Nimbus T-Shirt 12,Fashion,Nimbus,16625.11,10799.37,Active
+233,Aster T-Shirt 13,Fashion,Aster,19004.41,13982.43,Active
+234,Nova T-Shirt 14,Fashion,Nova,38481.09,22129.48,Active
+235,Vertex T-Shirt 15,Fashion,Vertex,25820.58,20990.91,Active
+236,UrbanLeaf T-Shirt 16,Fashion,UrbanLeaf,36685.03,26599.48,Active
+237,PrimeWorks T-Shirt 17,Fashion,PrimeWorks,25101.47,19356.87,Active
+238,BluePeak T-Shirt 18,Fashion,BluePeak,6776.51,5462.61,Active
+239,Crest T-Shirt 19,Fashion,Crest,21416.17,10350.7,Discontinued
+240,Nimbus T-Shirt 20,Fashion,Nimbus,22607.0,18503.63,Active
+241,Aster Jeans 01,Fashion,Aster,35393.65,20599.52,Active
+242,Nova Jeans 02,Fashion,Nova,18078.49,12922.23,Active
+243,Vertex Jeans 03,Fashion,Vertex,9892.16,5603.5,Active
+244,UrbanLeaf Jeans 04,Fashion,UrbanLeaf,20381.0,12101.9,Active
+245,PrimeWorks Jeans 05,Fashion,PrimeWorks,16373.72,10962.98,Active
+246,BluePeak Jeans 06,Fashion,BluePeak,15650.28,9703.15,Active
+247,Crest Jeans 07,Fashion,Crest,39064.74,31543.2,Active
+248,Nimbus Jeans 08,Fashion,Nimbus,26064.21,18269.82,Active
+249,Aster Jeans 09,Fashion,Aster,44076.95,25422.13,Active
+250,Nova Jeans 10,Fashion,Nova,30375.38,19614.84,Discontinued
+251,Vertex Jeans 11,Fashion,Vertex,40061.05,24419.78,Active
+252,UrbanLeaf Jeans 12,Fashion,UrbanLeaf,21002.91,16912.43,Active
+253,PrimeWorks Jeans 13,Fashion,PrimeWorks,28915.98,23008.81,Discontinued
+254,BluePeak Jeans 14,Fashion,BluePeak,28499.49,19218.82,Active
+255,Crest Jeans 15,Fashion,Crest,3790.26,2262.15,Active
+256,Nimbus Jeans 16,Fashion,Nimbus,14430.3,8356.03,Active
+257,Aster Jeans 17,Fashion,Aster,27340.98,16799.8,Discontinued
+258,Nova Jeans 18,Fashion,Nova,35198.59,28130.07,Discontinued
+259,Vertex Jeans 19,Fashion,Vertex,18776.01,10186.39,Active
+260,UrbanLeaf Jeans 20,Fashion,UrbanLeaf,5845.54,3272.18,Active
+261,PrimeWorks Sneakers 01,Fashion,PrimeWorks,42334.57,30406.25,Active
+262,BluePeak Sneakers 02,Fashion,BluePeak,9673.07,5948.89,Active
+263,Crest Sneakers 03,Fashion,Crest,3104.71,2417.81,Active
+264,Nimbus Sneakers 04,Fashion,Nimbus,1429.83,879.32,Active
+265,Aster Sneakers 05,Fashion,Aster,4900.8,3382.31,Active
+266,Nova Sneakers 06,Fashion,Nova,29553.76,23083.27,Active
+267,Vertex Sneakers 07,Fashion,Vertex,10513.68,7683.2,Discontinued
+268,UrbanLeaf Sneakers 08,Fashion,UrbanLeaf,28285.01,14839.28,Active
+269,PrimeWorks Sneakers 09,Fashion,PrimeWorks,1528.57,1078.57,Active
+270,BluePeak Sneakers 10,Fashion,BluePeak,38924.79,24866.94,Active
+271,Crest Sneakers 11,Fashion,Crest,24797.4,13041.92,Active
+272,Nimbus Sneakers 12,Fashion,Nimbus,26689.68,16953.95,Discontinued
+273,Aster Sneakers 13,Fashion,Aster,23674.83,16511.76,Active
+274,Nova Sneakers 14,Fashion,Nova,40924.31,26345.5,Active
+275,Vertex Sneakers 15,Fashion,Vertex,36260.67,22852.65,Active
+276,UrbanLeaf Sneakers 16,Fashion,UrbanLeaf,18696.12,9963.98,Active
+277,PrimeWorks Sneakers 17,Fashion,PrimeWorks,254.13,192.43,Active
+278,BluePeak Sneakers 18,Fashion,BluePeak,15638.85,10001.47,Active
+279,Crest Sneakers 19,Fashion,Crest,31027.71,20082.9,Discontinued
+280,Nimbus Sneakers 20,Fashion,Nimbus,13657.57,10112.0,Active
+281,Aster Backpack 01,Fashion,Aster,26965.92,20248.73,Active
+282,Nova Backpack 02,Fashion,Nova,8688.55,6776.51,Discontinued
+283,Vertex Backpack 03,Fashion,Vertex,17915.16,9593.78,Discontinued
+284,UrbanLeaf Backpack 04,Fashion,UrbanLeaf,37322.1,20713.82,Active
+285,PrimeWorks Backpack 05,Fashion,PrimeWorks,19145.21,10749.1,Active
+286,BluePeak Backpack 06,Fashion,BluePeak,12989.29,9515.89,Active
+287,Crest Backpack 07,Fashion,Crest,18727.45,14423.58,Active
+288,Nimbus Backpack 08,Fashion,Nimbus,6363.93,3293.47,Discontinued
+289,Aster Backpack 09,Fashion,Aster,27893.39,15969.68,Discontinued
+290,Nova Backpack 10,Fashion,Nova,8653.58,4210.78,Active
+291,Vertex Backpack 11,Fashion,Vertex,43644.8,21277.91,Active
+292,UrbanLeaf Backpack 12,Fashion,UrbanLeaf,12874.63,6727.17,Discontinued
+293,PrimeWorks Backpack 13,Fashion,PrimeWorks,32788.04,18333.62,Active
+294,BluePeak Backpack 14,Fashion,BluePeak,908.94,503.41,Discontinued
+295,Crest Backpack 15,Fashion,Crest,14193.06,10670.59,Active
+296,Nimbus Backpack 16,Fashion,Nimbus,20999.88,15730.68,Active
+297,Aster Backpack 17,Fashion,Aster,3839.98,2823.13,Active
+298,Nova Backpack 18,Fashion,Nova,2757.72,2050.98,Active
+299,Vertex Backpack 19,Fashion,Vertex,24557.84,13304.09,Active
+300,UrbanLeaf Backpack 20,Fashion,UrbanLeaf,36821.97,28043.82,Active
+301,PrimeWorks Jacket 01,Fashion,PrimeWorks,43863.28,31712.8,Discontinued
+302,BluePeak Jacket 02,Fashion,BluePeak,34762.33,21921.36,Active
+303,Crest Jacket 03,Fashion,Crest,9163.3,6689.3,Active
+304,Nimbus Jacket 04,Fashion,Nimbus,23570.98,19184.88,Discontinued
+305,Aster Jacket 05,Fashion,Aster,17663.25,14250.93,Active
+306,Nova Jacket 06,Fashion,Nova,7347.86,5346.31,Active
+307,Vertex Jacket 07,Fashion,Vertex,11585.75,8076.39,Active
+308,UrbanLeaf Jacket 08,Fashion,UrbanLeaf,16379.09,8152.03,Active
+309,PrimeWorks Jacket 09,Fashion,PrimeWorks,43804.01,24540.25,Discontinued
+310,BluePeak Jacket 10,Fashion,BluePeak,14771.98,7931.11,Active
+311,Crest Jacket 11,Fashion,Crest,26415.18,16234.1,Active
+312,Nimbus Jacket 12,Fashion,Nimbus,649.61,321.09,Discontinued
+313,Aster Jacket 13,Fashion,Aster,31056.19,16543.55,Active
+314,Nova Jacket 14,Fashion,Nova,11380.32,7396.9,Active
+315,Vertex Jacket 15,Fashion,Vertex,41905.48,34319.37,Active
+316,UrbanLeaf Jacket 16,Fashion,UrbanLeaf,2924.94,2044.99,Active
+317,PrimeWorks Jacket 17,Fashion,PrimeWorks,5880.78,3288.0,Active
+318,BluePeak Jacket 18,Fashion,BluePeak,36297.26,22836.94,Active
+319,Crest Jacket 19,Fashion,Crest,1205.54,733.5,Active
+320,Nimbus Jacket 20,Fashion,Nimbus,11468.66,5658.94,Discontinued
+321,Aster Notebook 01,Office Supplies,Aster,25266.36,16790.24,Discontinued
+322,Nova Notebook 02,Office Supplies,Nova,8742.47,4751.12,Active
+323,Vertex Notebook 03,Office Supplies,Vertex,14734.72,9419.23,Active
+324,UrbanLeaf Notebook 04,Office Supplies,UrbanLeaf,3332.23,1775.11,Active
+325,PrimeWorks Notebook 05,Office Supplies,PrimeWorks,36918.98,24519.59,Discontinued
+326,BluePeak Notebook 06,Office Supplies,BluePeak,282.21,196.68,Discontinued
+327,Crest Notebook 07,Office Supplies,Crest,33081.18,25809.84,Active
+328,Nimbus Notebook 08,Office Supplies,Nimbus,34976.74,19628.51,Active
+329,Aster Notebook 09,Office Supplies,Aster,29708.45,19703.99,Discontinued
+330,Nova Notebook 10,Office Supplies,Nova,8746.66,6230.21,Active
+331,Vertex Notebook 11,Office Supplies,Vertex,27683.51,16324.52,Active
+332,UrbanLeaf Notebook 12,Office Supplies,UrbanLeaf,5193.27,3416.59,Active
+333,PrimeWorks Notebook 13,Office Supplies,PrimeWorks,2209.03,1764.69,Active
+334,BluePeak Notebook 14,Office Supplies,BluePeak,39338.8,21585.47,Discontinued
+335,Crest Notebook 15,Office Supplies,Crest,8824.84,4331.39,Discontinued
+336,Nimbus Notebook 16,Office Supplies,Nimbus,29691.98,19560.46,Active
+337,Aster Notebook 17,Office Supplies,Aster,2446.58,1357.96,Active
+338,Nova Notebook 18,Office Supplies,Nova,835.6,662.76,Discontinued
+339,Vertex Notebook 19,Office Supplies,Vertex,41796.07,31886.49,Discontinued
+340,UrbanLeaf Notebook 20,Office Supplies,UrbanLeaf,36095.64,18070.85,Discontinued
+341,PrimeWorks Pen Set 01,Office Supplies,PrimeWorks,37035.69,27778.43,Active
+342,BluePeak Pen Set 02,Office Supplies,BluePeak,37108.02,21165.57,Active
+343,Crest Pen Set 03,Office Supplies,Crest,33109.94,25286.56,Active
+344,Nimbus Pen Set 04,Office Supplies,Nimbus,42521.01,34297.43,Active
+345,Aster Pen Set 05,Office Supplies,Aster,4779.82,2669.75,Discontinued
+346,Nova Pen Set 06,Office Supplies,Nova,8728.35,5751.16,Active
+347,Vertex Pen Set 07,Office Supplies,Vertex,25758.74,20662.4,Discontinued
+348,UrbanLeaf Pen Set 08,Office Supplies,UrbanLeaf,33638.35,24910.42,Active
+349,PrimeWorks Pen Set 09,Office Supplies,PrimeWorks,30433.54,21877.67,Discontinued
+350,BluePeak Pen Set 10,Office Supplies,BluePeak,39756.37,21337.85,Active
+351,Crest Pen Set 11,Office Supplies,Crest,24860.95,16199.28,Active
+352,Nimbus Pen Set 12,Office Supplies,Nimbus,24142.05,16512.47,Active
+353,Aster Pen Set 13,Office Supplies,Aster,40636.2,27105.47,Active
+354,Nova Pen Set 14,Office Supplies,Nova,38057.22,23602.96,Discontinued
+355,Vertex Pen Set 15,Office Supplies,Vertex,37220.44,21959.07,Active
+356,UrbanLeaf Pen Set 16,Office Supplies,UrbanLeaf,25450.73,14067.52,Active
+357,PrimeWorks Pen Set 17,Office Supplies,PrimeWorks,16360.38,10369.49,Discontinued
+358,BluePeak Pen Set 18,Office Supplies,BluePeak,258.75,127.25,Active
+359,Crest Pen Set 19,Office Supplies,Crest,26910.39,17652.87,Active
+360,Nimbus Pen Set 20,Office Supplies,Nimbus,543.96,443.16,Active
+361,Aster Printer Paper 01,Office Supplies,Aster,38543.49,18785.27,Active
+362,Nova Printer Paper 02,Office Supplies,Nova,41380.27,27055.76,Active
+363,Vertex Printer Paper 03,Office Supplies,Vertex,4469.35,2844.86,Active
+364,UrbanLeaf Printer Paper 04,Office Supplies,UrbanLeaf,6443.77,3897.24,Active
+365,PrimeWorks Printer Paper 05,Office Supplies,PrimeWorks,10676.49,8068.92,Active
+366,BluePeak Printer Paper 06,Office Supplies,BluePeak,25779.3,17361.9,Active
+367,Crest Printer Paper 07,Office Supplies,Crest,33108.4,24037.27,Discontinued
+368,Nimbus Printer Paper 08,Office Supplies,Nimbus,7987.39,6076.33,Active
+369,Aster Printer Paper 09,Office Supplies,Aster,26886.6,15651.6,Discontinued
+370,Nova Printer Paper 10,Office Supplies,Nova,3761.86,1877.22,Active
+371,Vertex Printer Paper 11,Office Supplies,Vertex,15819.88,11988.75,Discontinued
+372,UrbanLeaf Printer Paper 12,Office Supplies,UrbanLeaf,41878.51,21818.02,Active
+373,PrimeWorks Printer Paper 13,Office Supplies,PrimeWorks,33708.62,25915.95,Active
+374,BluePeak Printer Paper 14,Office Supplies,BluePeak,28616.45,19886.88,Active
+375,Crest Printer Paper 15,Office Supplies,Crest,13889.06,6861.22,Active
+376,Nimbus Printer Paper 16,Office Supplies,Nimbus,14875.72,10669.48,Active
+377,Aster Printer Paper 17,Office Supplies,Aster,2510.76,1829.68,Discontinued
+378,Nova Printer Paper 18,Office Supplies,Nova,43704.05,32164.68,Active
+379,Vertex Printer Paper 19,Office Supplies,Vertex,10188.33,5894.22,Discontinued
+380,UrbanLeaf Printer Paper 20,Office Supplies,UrbanLeaf,6873.55,4084.93,Discontinued
+381,PrimeWorks Desk Organizer 01,Office Supplies,PrimeWorks,25821.97,12827.47,Discontinued
+382,BluePeak Desk Organizer 02,Office Supplies,BluePeak,11999.47,7385.66,Discontinued
+383,Crest Desk Organizer 03,Office Supplies,Crest,34878.67,18287.85,Active
+384,Nimbus Desk Organizer 04,Office Supplies,Nimbus,21771.28,11916.66,Discontinued
+385,Aster Desk Organizer 05,Office Supplies,Aster,29438.12,16093.05,Active
+386,Nova Desk Organizer 06,Office Supplies,Nova,11093.6,6329.2,Discontinued
+387,Vertex Desk Organizer 07,Office Supplies,Vertex,14722.67,11692.85,Active
+388,UrbanLeaf Desk Organizer 08,Office Supplies,UrbanLeaf,5285.71,3280.41,Active
+389,PrimeWorks Desk Organizer 09,Office Supplies,PrimeWorks,15836.78,9328.67,Active
+390,BluePeak Desk Organizer 10,Office Supplies,BluePeak,34693.24,18649.24,Active
+391,Crest Desk Organizer 11,Office Supplies,Crest,27825.89,22724.13,Discontinued
+392,Nimbus Desk Organizer 12,Office Supplies,Nimbus,28137.4,17719.74,Active
+393,Aster Desk Organizer 13,Office Supplies,Aster,9185.91,5576.76,Active
+394,Nova Desk Organizer 14,Office Supplies,Nova,5278.64,2631.63,Active
+395,Vertex Desk Organizer 15,Office Supplies,Vertex,39126.67,29691.1,Active
+396,UrbanLeaf Desk Organizer 16,Office Supplies,UrbanLeaf,15611.39,11762.49,Active
+397,PrimeWorks Desk Organizer 17,Office Supplies,PrimeWorks,20390.26,9945.03,Active
+398,BluePeak Desk Organizer 18,Office Supplies,BluePeak,33365.58,18419.05,Active
+399,Crest Desk Organizer 19,Office Supplies,Crest,24808.8,17163.58,Active
+400,Nimbus Desk Organizer 20,Office Supplies,Nimbus,31354.43,22174.12,Discontinued
+401,Aster Stapler 01,Office Supplies,Aster,26339.47,18585.12,Active
+402,Nova Stapler 02,Office Supplies,Nova,11681.67,5845.94,Active
+403,Vertex Stapler 03,Office Supplies,Vertex,35566.19,24544.51,Active
+404,UrbanLeaf Stapler 04,Office Supplies,UrbanLeaf,21057.0,16874.24,Active
+405,PrimeWorks Stapler 05,Office Supplies,PrimeWorks,17641.87,10095.48,Active
+406,BluePeak Stapler 06,Office Supplies,BluePeak,38926.63,18937.29,Discontinued
+407,Crest Stapler 07,Office Supplies,Crest,10594.8,6456.88,Active
+408,Nimbus Stapler 08,Office Supplies,Nimbus,40698.27,26241.64,Active
+409,Aster Stapler 09,Office Supplies,Aster,8592.18,5586.82,Discontinued
+410,Nova Stapler 10,Office Supplies,Nova,25340.77,18302.11,Active
+411,Vertex Stapler 11,Office Supplies,Vertex,11320.8,7471.74,Active
+412,UrbanLeaf Stapler 12,Office Supplies,UrbanLeaf,22174.49,16255.96,Active
+413,PrimeWorks Stapler 13,Office Supplies,PrimeWorks,15768.4,9455.53,Active
+414,BluePeak Stapler 14,Office Supplies,BluePeak,10820.16,8792.5,Active
+415,Crest Stapler 15,Office Supplies,Crest,36582.21,25343.04,Discontinued
+416,Nimbus Stapler 16,Office Supplies,Nimbus,40095.49,30354.37,Active
+417,Aster Stapler 17,Office Supplies,Aster,42500.12,34114.83,Active
+418,Nova Stapler 18,Office Supplies,Nova,7038.94,5525.85,Active
+419,Vertex Stapler 19,Office Supplies,Vertex,4178.83,2548.88,Active
+420,UrbanLeaf Stapler 20,Office Supplies,UrbanLeaf,18925.67,12770.77,Discontinued
+421,PrimeWorks Yoga Mat 01,Sports,PrimeWorks,43681.54,34478.28,Active
+422,BluePeak Yoga Mat 02,Sports,BluePeak,20350.32,10679.9,Active
+423,Crest Yoga Mat 03,Sports,Crest,26251.12,18705.93,Active
+424,Nimbus Yoga Mat 04,Sports,Nimbus,38850.8,22730.03,Active
+425,Aster Yoga Mat 05,Sports,Aster,19495.38,15383.04,Active
+426,Nova Yoga Mat 06,Sports,Nova,29616.37,19903.59,Active
+427,Vertex Yoga Mat 07,Sports,Vertex,14457.96,9679.54,Active
+428,UrbanLeaf Yoga Mat 08,Sports,UrbanLeaf,8490.05,6498.6,Active
+429,PrimeWorks Yoga Mat 09,Sports,PrimeWorks,32786.81,24270.37,Discontinued
+430,BluePeak Yoga Mat 10,Sports,BluePeak,43263.53,25228.62,Active
+431,Crest Yoga Mat 11,Sports,Crest,7050.08,3834.52,Active
+432,Nimbus Yoga Mat 12,Sports,Nimbus,8517.41,6296.34,Active
+433,Aster Yoga Mat 13,Sports,Aster,27350.8,18822.9,Active
+434,Nova Yoga Mat 14,Sports,Nova,10583.33,5173.86,Active
+435,Vertex Yoga Mat 15,Sports,Vertex,31044.32,19931.84,Discontinued
+436,UrbanLeaf Yoga Mat 16,Sports,UrbanLeaf,32112.86,19497.2,Discontinued
+437,PrimeWorks Yoga Mat 17,Sports,PrimeWorks,22242.19,11716.17,Active
+438,BluePeak Yoga Mat 18,Sports,BluePeak,10375.72,6421.74,Active
+439,Crest Yoga Mat 19,Sports,Crest,41663.22,33458.37,Active
+440,Nimbus Yoga Mat 20,Sports,Nimbus,33470.91,27312.36,Active
+441,Aster Dumbbells 01,Sports,Aster,3209.6,2552.32,Discontinued
+442,Nova Dumbbells 02,Sports,Nova,39054.02,25251.57,Active
+443,Vertex Dumbbells 03,Sports,Vertex,39038.18,30519.25,Discontinued
+444,UrbanLeaf Dumbbells 04,Sports,UrbanLeaf,18367.79,9077.75,Discontinued
+445,PrimeWorks Dumbbells 05,Sports,PrimeWorks,32478.99,19942.46,Active
+446,BluePeak Dumbbells 06,Sports,BluePeak,23549.05,14919.44,Active
+447,Crest Dumbbells 07,Sports,Crest,39530.65,22277.31,Discontinued
+448,Nimbus Dumbbells 08,Sports,Nimbus,44276.42,21843.57,Discontinued
+449,Aster Dumbbells 09,Sports,Aster,23346.67,16212.41,Active
+450,Nova Dumbbells 10,Sports,Nova,8745.8,5505.03,Active
+451,Vertex Dumbbells 11,Sports,Vertex,34872.05,20128.53,Active
+452,UrbanLeaf Dumbbells 12,Sports,UrbanLeaf,19155.18,13187.68,Active
+453,PrimeWorks Dumbbells 13,Sports,PrimeWorks,31125.39,24503.45,Discontinued
+454,BluePeak Dumbbells 14,Sports,BluePeak,37387.73,23688.02,Active
+455,Crest Dumbbells 15,Sports,Crest,8294.77,5632.58,Active
+456,Nimbus Dumbbells 16,Sports,Nimbus,17839.74,10525.03,Active
+457,Aster Dumbbells 17,Sports,Aster,8254.82,5619.12,Active
+458,Nova Dumbbells 18,Sports,Nova,39744.04,20295.73,Active
+459,Vertex Dumbbells 19,Sports,Vertex,31204.35,24602.61,Active
+460,UrbanLeaf Dumbbells 20,Sports,UrbanLeaf,32397.27,16911.54,Active
+461,PrimeWorks Cricket Bat 01,Sports,PrimeWorks,31853.65,22156.91,Active
+462,BluePeak Cricket Bat 02,Sports,BluePeak,23690.82,14465.37,Active
+463,Crest Cricket Bat 03,Sports,Crest,17195.87,10479.27,Active
+464,Nimbus Cricket Bat 04,Sports,Nimbus,41073.31,27612.24,Active
+465,Aster Cricket Bat 05,Sports,Aster,7505.05,3971.42,Active
+466,Nova Cricket Bat 06,Sports,Nova,19026.28,11134.87,Discontinued
+467,Vertex Cricket Bat 07,Sports,Vertex,13172.93,7132.31,Active
+468,UrbanLeaf Cricket Bat 08,Sports,UrbanLeaf,43229.42,20802.05,Active
+469,PrimeWorks Cricket Bat 09,Sports,PrimeWorks,796.3,516.95,Discontinued
+470,BluePeak Cricket Bat 10,Sports,BluePeak,24571.68,11842.45,Discontinued
+471,Crest Cricket Bat 11,Sports,Crest,10895.06,7410.96,Discontinued
+472,Nimbus Cricket Bat 12,Sports,Nimbus,20554.8,12954.41,Active
+473,Aster Cricket Bat 13,Sports,Aster,11200.91,7460.88,Active
+474,Nova Cricket Bat 14,Sports,Nova,2439.12,1293.73,Active
+475,Vertex Cricket Bat 15,Sports,Vertex,1893.27,1458.39,Active
+476,UrbanLeaf Cricket Bat 16,Sports,UrbanLeaf,15067.22,7681.55,Active
+477,PrimeWorks Cricket Bat 17,Sports,PrimeWorks,18908.82,10222.19,Active
+478,BluePeak Cricket Bat 18,Sports,BluePeak,27596.27,19734.5,Active
+479,Crest Cricket Bat 19,Sports,Crest,43491.62,31956.5,Active
+480,Nimbus Cricket Bat 20,Sports,Nimbus,41933.72,21455.93,Active
+481,Aster Football 01,Sports,Aster,14696.28,11538.93,Active
+482,Nova Football 02,Sports,Nova,34190.28,26214.55,Active
+483,Vertex Football 03,Sports,Vertex,13354.26,7020.94,Active
+484,UrbanLeaf Football 04,Sports,UrbanLeaf,14982.08,9299.04,Active
+485,PrimeWorks Football 05,Sports,PrimeWorks,31388.37,21598.28,Active
+486,BluePeak Football 06,Sports,BluePeak,25818.68,20990.04,Active
+487,Crest Football 07,Sports,Crest,21893.92,15635.38,Active
+488,Nimbus Football 08,Sports,Nimbus,19360.65,14873.84,Active
+489,Aster Football 09,Sports,Aster,23761.26,19444.04,Active
+490,Nova Football 10,Sports,Nova,41737.97,28751.56,Discontinued
+491,Vertex Football 11,Sports,Vertex,23506.83,16333.29,Discontinued
+492,UrbanLeaf Football 12,Sports,UrbanLeaf,36407.12,28413.78,Active
+493,PrimeWorks Football 13,Sports,PrimeWorks,31959.27,25981.21,Active
+494,BluePeak Football 14,Sports,BluePeak,5539.77,3534.71,Active
+495,Crest Football 15,Sports,Crest,33251.71,18304.82,Discontinued
+496,Nimbus Football 16,Sports,Nimbus,18778.34,11144.75,Active
+497,Aster Football 17,Sports,Aster,755.55,414.35,Active
+498,Nova Football 18,Sports,Nova,11635.18,5853.24,Active
+499,Vertex Football 19,Sports,Vertex,22924.36,13528.45,Active
+500,UrbanLeaf Football 20,Sports,UrbanLeaf,5344.2,3170.8,Discontinued
+501,PrimeWorks Water Bottle 01,Sports,PrimeWorks,32666.75,22521.69,Active
+502,BluePeak Water Bottle 02,Sports,BluePeak,37483.91,20464.91,Active
+503,Crest Water Bottle 03,Sports,Crest,41522.02,26694.37,Discontinued
+504,Nimbus Water Bottle 04,Sports,Nimbus,35927.13,25131.81,Discontinued
+505,Aster Water Bottle 05,Sports,Aster,7203.54,4585.85,Active
+506,Nova Water Bottle 06,Sports,Nova,20945.54,15851.93,Active
+507,Vertex Water Bottle 07,Sports,Vertex,37620.98,21887.02,Active
+508,UrbanLeaf Water Bottle 08,Sports,UrbanLeaf,25094.18,12204.91,Active
+509,PrimeWorks Water Bottle 09,Sports,PrimeWorks,36029.21,28172.32,Active
+510,BluePeak Water Bottle 10,Sports,BluePeak,3213.03,1705.36,Active
+511,Crest Water Bottle 11,Sports,Crest,15427.07,9373.21,Active
+512,Nimbus Water Bottle 12,Sports,Nimbus,25801.43,15802.15,Active
+513,Aster Water Bottle 13,Sports,Aster,38940.57,28641.71,Active
+514,Nova Water Bottle 14,Sports,Nova,32015.34,18322.67,Active
+515,Vertex Water Bottle 15,Sports,Vertex,22493.19,12614.14,Discontinued
+516,UrbanLeaf Water Bottle 16,Sports,UrbanLeaf,37368.22,21781.7,Active
+517,PrimeWorks Water Bottle 17,Sports,PrimeWorks,8081.82,4907.55,Active
+518,BluePeak Water Bottle 18,Sports,BluePeak,35056.12,27713.28,Discontinued
+519,Crest Water Bottle 19,Sports,Crest,22893.26,17208.14,Active
+520,Nimbus Water Bottle 20,Sports,Nimbus,8761.97,6957.32,Active

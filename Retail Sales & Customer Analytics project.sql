@@ -1,18 +1,54 @@
 
+-- =====================================================
+-- DATA VALIDATION AND QUALITY CHECKS
+-- =====================================================
 
-1-- Data_validation & Cleaning
-Step_1 - checking all_tables row & column count ,Null_validation 
+USE retail_analytics;
 
+-- STEP 1: ROW COUNT AND NULL VALIDATION
 
-use retail_analytics ;
-select * from customers ;
-select count(*) from customers ;
-select * from customers where customer_id is null or customer_name is null or email	is null or customer_segment is  null 
-or city is null or region is null or signup_date is null ; 
+-- Customers
+SELECT COUNT(*) AS total_customers FROM customers;
 
+SELECT *
+FROM customers
+WHERE customer_id IS NULL
+   OR customer_name IS NULL
+   OR email IS NULL
+   OR customer_segment IS NULL
+   OR city IS NULL
+   OR region IS NULL
+   OR signup_date IS NULL;
 
-select * from order_items ;
-select count(*) from order_items ;
+-- Products
+SELECT COUNT(*) AS total_products FROM products;
+
+SELECT *
+FROM products
+WHERE product_id IS NULL
+   OR product_name IS NULL
+   OR category IS NULL
+   OR brand IS NULL
+   OR unit_price IS NULL
+   OR unit_cost IS NULL
+   OR product_status IS NULL;
+
+-- Orders
+SELECT COUNT(*) AS total_orders FROM orders;
+
+SELECT *
+FROM orders
+WHERE order_id IS NULL
+   OR customer_id IS NULL
+   OR order_date IS NULL
+   OR order_status IS NULL
+   OR sales_channel IS NULL
+   OR payment_method IS NULL
+   OR region IS NULL;
+
+-- Order Items
+SELECT COUNT(*) AS total_order_items FROM order_items;
+
 SELECT *
 FROM order_items
 WHERE order_item_id IS NULL
@@ -25,76 +61,67 @@ WHERE order_item_id IS NULL
    OR line_cost IS NULL
    OR line_profit IS NULL;
 
- select  * from orders ;
- select count(*) from orders ;
- SELECT *
-FROM orders
-WHERE order_id IS NULL
-   OR customer_id IS NULL
-   OR order_date IS NULL
-   OR order_status IS NULL
-   OR sales_channel IS NULL
-   OR payment_method IS NULL
-   OR region IS NULL;
 
-select * from products ;
-select count(*) from products ;
-SELECT *
-FROM products
-WHERE product_id IS NULL
-   OR product_name IS NULL
-   OR category IS NULL
-   OR brand IS NULL
-   OR unit_price IS NULL
-   OR unit_cost IS NULL
-   OR product_status IS NULL;
-   
-   Step_2 - Duplicate_validation 
-   
+-- STEP 2: DUPLICATE VALIDATION
+
 SELECT customer_id, COUNT(*) AS duplicate_count
 FROM customers
 GROUP BY customer_id
-HAVING COUNT(*) > 1; 
+HAVING COUNT(*) > 1;
+
+SELECT product_id, COUNT(*) AS duplicate_count
+FROM products
+GROUP BY product_id
+HAVING COUNT(*) > 1;
+
+SELECT order_id, COUNT(*) AS duplicate_count
+FROM orders
+GROUP BY order_id
+HAVING COUNT(*) > 1;
 
 SELECT order_item_id, COUNT(*) AS duplicate_count
 FROM order_items
 GROUP BY order_item_id
 HAVING COUNT(*) > 1;
 
-SELECT order_id, COUNT(*) AS duplicate_count
-FROM orders 
-GROUP BY order_id
-HAVING COUNT(*) > 1;
 
-SELECT product_id, COUNT(*) AS duplicate_count
-FROM products 
-GROUP BY product_id
-HAVING COUNT(*) > 1;
-
-step 3-- Data_type validation 
+-- STEP 3: DATA TYPE VALIDATION
 
 DESCRIBE customers;
 DESCRIBE products;
 DESCRIBE orders;
 DESCRIBE order_items;
 
-step 4 Relationship validation.
 
+-- STEP 4: RELATIONSHIP VALIDATION
+
+-- Check orders without a matching customer
 SELECT COUNT(*) AS orphan_orders
 FROM orders o
 LEFT JOIN customers c
     ON o.customer_id = c.customer_id
-WHERE c.customer_id IS NULL; 
+WHERE c.customer_id IS NULL;
 
-select count(*) as orphan_record from order_items left join orders
- On Order_items.order_id = orders.order_id where orders.order_id
-Is null ;
+-- Check order items without a matching order
+SELECT COUNT(*) AS orphan_order_records
+FROM order_items oi
+LEFT JOIN orders o
+    ON oi.order_id = o.order_id
+WHERE o.order_id IS NULL;
 
-select count(*) as orphan_record from order_items left join products
- On Order_items.product_id = products.product_id where products.product_id 
-Is null ;
+-- Check order items without a matching product
+SELECT COUNT(*) AS orphan_product_records
+FROM order_items oi
+LEFT JOIN products p
+    ON oi.product_id = p.product_id
+WHERE p.product_id IS NULL;
 
-Step 5 Data accuracy validation
+
+-- STEP 5: DATA ACCURACY VALIDATION
+
+-- Compare stored line_sales with calculated discounted sales.
+-- Result observed during validation: 270 mismatched records.
+-- These discrepancies were identified but not fully investigated.
 
 SELECT COUNT(*) AS failed_records
 FROM order_items
@@ -102,307 +129,237 @@ WHERE ABS(
     line_sales -
     ROUND(quantity * unit_price * (1 - discount_pct), 2)
 ) > 0.01;
-Result: we found 270 mismatch result
 
-. Business Rule Validation.
+
+-- STEP 6: BUSINESS RULE VALIDATION
+
+-- Check invalid or zero quantities
 SELECT *
 FROM order_items
 WHERE quantity <= 0;
 
-Validate discount percentage
+-- Check discount percentages outside the valid range
 SELECT *
 FROM order_items
 WHERE discount_pct < 0
    OR discount_pct > 1;
-   
-  Validate unit price 
-   SELECT *
+
+-- Check negative selling prices
+SELECT *
 FROM order_items
 WHERE unit_price < 0;
 
-Validate unit cost
+-- Check negative product costs
 SELECT *
 FROM products
 WHERE unit_cost < 0;
 
-Business Analysis--EDA (Exploratory Data Analysis)
 
-Q1. Total Revenue
-Write an SQL query to calculate the total revenue generated by the business
-Conditions:
-- Include Shipped, Processing and Delivered orders.
-- Exclude Cancelled and Returned orders.
-- Use the line_sales column from order_items.
+-- =====================================================
+-- BUSINESS ANALYSIS - EDA (EXPLORATORY DATA ANALYSIS)
+-- =====================================================
 
-Answer: 
-
-use retail_analytics ;
-
-select sum(line_sales) from orders join order_items on 
-orders.order_id = order_items.order_id where orders.order_status In ("Shipped"
-,"Processing" , "Delivered") ;
-Write an SQL query to calculate the total number of orders.
-
-Conditions:
-- Include Shipped, Processing and Delivered orders.
-- Exclude Cancelled and Returned orders.
-- Count each order only once.
+USE retail_analytics;
 
 
-select count(Write an SQL query to calculate the total number of orders.
+-- Q1. TOTAL REVENUE
 
-Answer :  select  count(Distinct order_items.order_id) as Total_orders  from orders join order_items on 
-orders.order_id = order_items.order_id where orders.order_status In ("Shipped"
-,"Processing" , "Delivered") ;
+SELECT
+    SUM(oi.line_sales) AS total_revenue
+FROM orders o
+JOIN order_items oi
+    ON o.order_id = oi.order_id
+WHERE o.order_status IN ('Shipped', 'Processing', 'Delivered');
 
-Q3. Total Quantity Sold
-Write an SQL query to calculate the total quantity of products sold.
 
-Conditions:
-- Include Shipped, Processing and Delivered orders.
-- Exclude Cancelled and Returned orders.
-- Use the quantity column from order_items.
+-- Q2. TOTAL NUMBER OF ORDERS
 
-Answer: SELECT SUM(order_items.quantity) AS total_quantity_sold
-FROM orders
-JOIN order_items
-    ON orders.order_id = order_items.order_id
-WHERE orders.order_status IN ('Shipped', 'Processing', 'Delivered');
+SELECT
+    COUNT(DISTINCT o.order_id) AS total_orders
+FROM orders o
+WHERE o.order_status IN ('Shipped', 'Processing', 'Delivered');
 
-Q4. Total Profit
-Write an SQL query to calculate the total profit generated by the business.
 
-Conditions:
-- Include Shipped, Processing and Delivered orders.
-- Exclude Cancelled and Returned orders.
-- Use the line_profit column from order_items
+-- Q3. TOTAL QUANTITY SOLD
 
-Answer SELECT SUM(order_items.line_profit) AS total_profit
-FROM orders
-JOIN order_items
-    ON orders.order_id = order_items.order_id
-WHERE orders.order_status IN ('Shipped', 'Processing', 'Delivered');
-Q5. Average Order Value (AOV)
-Write an SQL query to calculate the Average Order Value.
+SELECT
+    SUM(oi.quantity) AS total_quantity_sold
+FROM orders o
+JOIN order_items oi
+    ON o.order_id = oi.order_id
+WHERE o.order_status IN ('Shipped', 'Processing', 'Delivered');
 
-Conditions:
-- Include Shipped, Processing and Delivered orders.
-- Exclude Cancelled and Returned orders.
-- Calculate average revenue per order, not per order-item row.
-Answer: SELECT
+
+-- Q4. TOTAL PROFIT
+
+SELECT
+    SUM(oi.line_profit) AS total_profit
+FROM orders o
+JOIN order_items oi
+    ON o.order_id = oi.order_id
+WHERE o.order_status IN ('Shipped', 'Processing', 'Delivered');
+
+
+-- Q5. AVERAGE ORDER VALUE (AOV)
+
+SELECT
     SUM(oi.line_sales) / COUNT(DISTINCT o.order_id) AS average_order_value
 FROM orders o
 JOIN order_items oi
     ON o.order_id = oi.order_id
 WHERE o.order_status IN ('Shipped', 'Processing', 'Delivered');
 
-Write an SQL query to find the order that generated the highest revenue.
 
-Conditions:
-- Include Shipped, Processing and Delivered orders.
-- Exclude Cancelled and Returned orders.
-- Calculate revenue at the order level, not the individual product level.
-- Display order_id and total order revenue.
+-- Q6. HIGHEST REVENUE ORDER
 
-Answer:SELECT
-    orders.order_id,
-    SUM(order_items.line_sales) AS total_order_revenue
-FROM orders
-JOIN order_items
-    ON orders.order_id = order_items.order_id
-WHERE orders.order_status IN ('Shipped', 'Processing', 'Delivered')
-GROUP BY orders.order_id
+SELECT
+    o.order_id,
+    SUM(oi.line_sales) AS total_order_revenue
+FROM orders o
+JOIN order_items oi
+    ON o.order_id = oi.order_id
+WHERE o.order_status IN ('Shipped', 'Processing', 'Delivered')
+GROUP BY o.order_id
 ORDER BY total_order_revenue DESC
 LIMIT 1;
 
- Q7. Lowest Revenue Order
-Write an SQL query to find the order that generated the lowest revenue.
 
-Conditions:
-- Include Shipped, Processing and Delivered orders.
-- Exclude Cancelled and Returned orders.
-- Calculate revenue at the order level.
-- Display order_id and total order revenue.
-- Return only one order.
-
-Answer SELECT
-    orders.order_id,
-    SUM(order_items.line_sales) AS total_order_revenue
-FROM orders
-JOIN order_items
-    ON orders.order_id = order_items.order_id
-WHERE orders.order_status IN ('Shipped', 'Processing', 'Delivered')
-GROUP BY orders.order_id
-ORDER BY total_order_revenue Asc
-LIMIT 1;
-
-Q8. Total Sales by Region
-Write an SQL query to calculate total revenue generated by each region.
-
-Conditions:
-- Include Shipped, Processing and Delivered orders.
-- Exclude Cancelled and Returned orders.
-- Display region and total revenue.
-- Sort revenue from highest to lowest.
-
-Answer : SELECT
-    orders.region,
-    SUM(order_items.line_sales) AS total_order_revenue
-FROM orders
-JOIN order_items
-    ON orders.order_id = order_items.order_id
-WHERE orders.order_status IN ('Shipped', 'Processing', 'Delivered')
-GROUP BY orders.region
-ORDER BY total_order_revenue Desc
-;
-
-Q9. Total Profit by Region
-Write an SQL query to calculate total profit generated by each region.
-
-Conditions:
-- Include Shipped, Processing and Delivered orders.
-- Exclude Cancelled and Returned orders.
-- Display region and total profit.
-- Sort profit from highest to lowest.
-
-Answer : SELECT
-    orders.region,
-    SUM(order_items.line_profit) AS total_profit
-FROM orders
-JOIN order_items
-    ON orders.order_id = order_items.order_id
-WHERE orders.order_status IN ('Shipped', 'Processing', 'Delivered')
-GROUP BY orders.region
-ORDER BY total_profit Desc
-;
-
-
-Q10. Profit Margin by Region
-Write an SQL query to calculate the profit margin percentage for each region.
-
-Conditions:
-- Include Shipped, Processing and Delivered orders.
-- Exclude Cancelled and Returned orders.
-- Display region and profit margin percentage.
-- Sort from highest to lowest profit margin.
-
-Answer : SELECT
-    orders.region,
-    Round(SUM(order_items.line_profit)/sum(order_items.line_sales)*100,2)  AS total_profit_margin
-FROM orders
-JOIN order_items
-    ON orders.order_id = order_items.order_id
-WHERE orders.order_status IN ('Shipped', 'Processing', 'Delivered')
-GROUP BY orders.region
-ORDER BY total_profit_margin Desc
-;
-Q11. Total Revenue by Product Category
-Write an SQL query to calculate total revenue generated by each product category.
-
-Conditions:
-- Include Shipped, Processing and Delivered orders.
-- Exclude Cancelled and Returned orders.
-- Display category and total revenue.
-- Sort revenue from highest to lowest.
-
-Answer : SELECT
-    products.category,sum(order_items.line_sales) as total_revenue_generated 
-   
-FROM orders
-JOIN order_items
-    ON orders.order_id = order_items.order_id join products on products.product_id = order_items.product_id 
-WHERE orders.order_status IN ('Shipped', 'Processing', 'Delivered')
-GROUP BY products.category
-ORDER BY total_revenue_generated Desc ;
-
-Total Profit by Product Category
-Write an SQL query to calculate total profit generated by each product category.
-
-Conditions:
-- Include Shipped, Processing and Delivered orders.
-- Exclude Cancelled and Returned orders.
-- Display category and total profit.
-- Sort profit from highest to lowest.
-
-Answer: SELECT
-    products.category,sum(order_items.line_profit) as total_profit 
-   
-FROM orders
-JOIN order_items
-    ON orders.order_id = order_items.order_id join products on products.product_id = order_items.product_id 
-WHERE orders.order_status IN ('Shipped', 'Processing', 'Delivered')
-GROUP BY products.category
-ORDER BY total_profit Desc ;
-
-Total Quantity Sold by Product Category
-Write an SQL query to calculate the total quantity sold in each product category.
-
-Conditions:
-- Include Shipped, Processing and Delivered orders.
-- Exclude Cancelled and Returned orders.
-- Display category and total quantity sold.
-- Sort quantity from highest to lowest.
-
-Answer : SELECT
-    products.category,sum(order_items.quantity) as Total_quantity_sold
-   FROM orders
-JOIN order_items
-    ON orders.order_id = order_items.order_id join products on products.product_id = order_items.product_id 
-WHERE orders.order_status IN ('Shipped', 'Processing', 'Delivered')
-GROUP BY products.category
-ORDER BY Total_quantity_sold Desc ;
-
-Q14. Top 5 Products by Revenue
-Write an SQL query to find the top 5 products generating the highest revenue.
-
-Conditions:
-- Include Shipped, Processing and Delivered orders.
-- Exclude Cancelled and Returned orders.
-- Display product name and total revenue.
-- Sort revenue from highest to lowest.
-- Return only 5 products.
+-- Q7. LOWEST REVENUE ORDER
 
 SELECT
-    products.product_name,sum(order_items.line_sales) as Total_revenue_generated
-   FROM orders
-JOIN order_items
-    ON orders.order_id = order_items.order_id join products on products.product_id = order_items.product_id 
-WHERE orders.order_status IN ('Shipped', 'Processing', 'Delivered')
-GROUP BY products.product_id
-ORDER BY  Total_revenue_generated Desc
-Limit 5  ;
+    o.order_id,
+    SUM(oi.line_sales) AS total_order_revenue
+FROM orders o
+JOIN order_items oi
+    ON o.order_id = oi.order_id
+WHERE o.order_status IN ('Shipped', 'Processing', 'Delivered')
+GROUP BY o.order_id
+ORDER BY total_order_revenue ASC
+LIMIT 1;
 
-Q15. Bottom 5 Products by Revenue
-Write an SQL query to find the 5 products generating the lowest revenue.
 
-Conditions:
-- Include Shipped, Processing and Delivered orders.
-- Exclude Cancelled and Returned orders.
-- Display product name and total revenue.
-- Sort revenue from lowest to highest.
-- Return only 5 products.
+-- Q8. TOTAL REVENUE BY REGION
 
-Answer : SELECT
-    products.product_name,sum(order_items.line_sales) as Total_revenue_generated
-   FROM orders
-JOIN order_items
-    ON orders.order_id = order_items.order_id join products on products.product_id = order_items.product_id 
-WHERE orders.order_status IN ('Shipped', 'Processing', 'Delivered')
-GROUP BY products.product_id,products.product_name
-ORDER BY  Total_revenue_generated Asc 
-Limit 5  ;
+SELECT
+    o.region,
+    SUM(oi.line_sales) AS total_revenue
+FROM orders o
+JOIN order_items oi
+    ON o.order_id = oi.order_id
+WHERE o.order_status IN ('Shipped', 'Processing', 'Delivered')
+GROUP BY o.region
+ORDER BY total_revenue DESC;
 
-Q16. Average Selling Price by Product Category
-Write an SQL query to calculate the average selling price per unit for each product category.
 
-Conditions:
-- Include Shipped, Processing and Delivered orders.
-- Exclude Cancelled and Returned orders.
-- Use line_sales and quantity to calculate the average selling price per unit.
-- Display category and average selling price.
-- Round the result to 2 decimal places.
+-- Q9. TOTAL PROFIT BY REGION
 
-Answer : SELECT
+SELECT
+    o.region,
+    SUM(oi.line_profit) AS total_profit
+FROM orders o
+JOIN order_items oi
+    ON o.order_id = oi.order_id
+WHERE o.order_status IN ('Shipped', 'Processing', 'Delivered')
+GROUP BY o.region
+ORDER BY total_profit DESC;
+
+
+-- Q10. PROFIT MARGIN BY REGION
+
+SELECT
+    o.region,
+    ROUND(
+        SUM(oi.line_profit) / SUM(oi.line_sales) * 100,
+        2
+    ) AS profit_margin
+FROM orders o
+JOIN order_items oi
+    ON o.order_id = oi.order_id
+WHERE o.order_status IN ('Shipped', 'Processing', 'Delivered')
+GROUP BY o.region
+ORDER BY profit_margin DESC;
+
+
+-- Q11. TOTAL REVENUE BY PRODUCT CATEGORY
+
+SELECT
+    p.category,
+    SUM(oi.line_sales) AS total_revenue
+FROM orders o
+JOIN order_items oi
+    ON o.order_id = oi.order_id
+JOIN products p
+    ON p.product_id = oi.product_id
+WHERE o.order_status IN ('Shipped', 'Processing', 'Delivered')
+GROUP BY p.category
+ORDER BY total_revenue DESC;
+
+
+-- Q12. TOTAL PROFIT BY PRODUCT CATEGORY
+
+SELECT
+    p.category,
+    SUM(oi.line_profit) AS total_profit
+FROM orders o
+JOIN order_items oi
+    ON o.order_id = oi.order_id
+JOIN products p
+    ON p.product_id = oi.product_id
+WHERE o.order_status IN ('Shipped', 'Processing', 'Delivered')
+GROUP BY p.category
+ORDER BY total_profit DESC;
+
+
+-- Q13. TOTAL QUANTITY SOLD BY PRODUCT CATEGORY
+
+SELECT
+    p.category,
+    SUM(oi.quantity) AS total_quantity_sold
+FROM orders o
+JOIN order_items oi
+    ON o.order_id = oi.order_id
+JOIN products p
+    ON p.product_id = oi.product_id
+WHERE o.order_status IN ('Shipped', 'Processing', 'Delivered')
+GROUP BY p.category
+ORDER BY total_quantity_sold DESC;
+
+
+-- Q14. TOP 5 PRODUCTS BY REVENUE
+
+SELECT
+    p.product_name,
+    SUM(oi.line_sales) AS total_revenue
+FROM orders o
+JOIN order_items oi
+    ON o.order_id = oi.order_id
+JOIN products p
+    ON p.product_id = oi.product_id
+WHERE o.order_status IN ('Shipped', 'Processing', 'Delivered')
+GROUP BY p.product_id, p.product_name
+ORDER BY total_revenue DESC
+LIMIT 5;
+
+
+-- Q15. BOTTOM 5 PRODUCTS BY REVENUE
+
+SELECT
+    p.product_name,
+    SUM(oi.line_sales) AS total_revenue
+FROM orders o
+JOIN order_items oi
+    ON o.order_id = oi.order_id
+JOIN products p
+    ON p.product_id = oi.product_id
+WHERE o.order_status IN ('Shipped', 'Processing', 'Delivered')
+GROUP BY p.product_id, p.product_name
+ORDER BY total_revenue ASC
+LIMIT 5;
+
+
+-- Q16. AVERAGE SELLING PRICE BY PRODUCT CATEGORY
+
+SELECT
     p.category,
     ROUND(
         SUM(oi.line_sales) / SUM(oi.quantity),
@@ -417,15 +374,10 @@ WHERE o.order_status IN ('Shipped', 'Processing', 'Delivered')
 GROUP BY p.category
 ORDER BY average_selling_price DESC;
 
-Q17. Total Revenue by Customer Segment
-Write an SQL query to calculate total revenue generated by each customer segment.
-Conditions:
-Include Shipped, Processing and Delivered orders.
-Exclude Cancelled and Returned orders.
-Display customer segment and total revenue.
-Sort revenue from highest to lowest.
 
-Answer : SELECT
+-- Q17. TOTAL REVENUE BY CUSTOMER SEGMENT
+
+SELECT
     c.customer_segment,
     SUM(oi.line_sales) AS total_revenue
 FROM customers c
@@ -436,16 +388,11 @@ JOIN order_items oi
 WHERE o.order_status IN ('Shipped', 'Processing', 'Delivered')
 GROUP BY c.customer_segment
 ORDER BY total_revenue DESC;
-Q18. Total Orders by Customer Segment
-Write an SQL query to calculate the total number of orders placed by each customer segment.
 
-Conditions:
-- Include Shipped, Processing and Delivered orders.
-- Exclude Cancelled and Returned orders.
-- Display customer segment and total orders.
-- Count each order only once.
-- Sort from highest to lowest.
-Answer : SELECT
+
+-- Q18. TOTAL ORDERS BY CUSTOMER SEGMENT
+
+SELECT
     c.customer_segment,
     COUNT(DISTINCT o.order_id) AS total_orders
 FROM customers c
@@ -455,14 +402,8 @@ WHERE o.order_status IN ('Shipped', 'Processing', 'Delivered')
 GROUP BY c.customer_segment
 ORDER BY total_orders DESC;
 
-Q19. Total Revenue by Customer
-Write an SQL query to calculate total revenue generated by each customer.
 
-Conditions:
-- Include Shipped, Processing and Delivered orders.
-- Exclude Cancelled and Returned orders.
-- Display customer name and total revenue.
-- Sort revenue from highest to lowest.
+-- Q19. TOTAL REVENUE BY CUSTOMER
 
 SELECT
     c.customer_id,
@@ -477,16 +418,10 @@ WHERE o.order_status IN ('Shipped', 'Processing', 'Delivered')
 GROUP BY c.customer_id, c.customer_name
 ORDER BY total_revenue DESC;
 
-Q20. Top 10 Customers by Revenue
-Write an SQL query to find the top 10 customers generating the highest revenue.
 
-Conditions:
-- Include Shipped, Processing and Delivered orders.
-- Exclude Cancelled and Returned orders.
-- Display customer name and total revenue.
-- Sort from highest to lowest.
-- Return only 10 customers.
-Answer : SELECT
+-- Q20. TOP 10 CUSTOMERS BY REVENUE
+
+SELECT
     c.customer_id,
     c.customer_name,
     SUM(oi.line_sales) AS total_revenue
@@ -499,16 +434,11 @@ WHERE o.order_status IN ('Shipped', 'Processing', 'Delivered')
 GROUP BY c.customer_id, c.customer_name
 ORDER BY total_revenue DESC
 LIMIT 10;
-Q21. Highest Spending Customer
-Write an SQL query to find the single customer who has spent the most money.
 
-Conditions:
-- Include Shipped, Processing and Delivered orders.
-- Exclude Cancelled and Returned orders.
-- Display customer ID, customer name and total revenue.
-- Return only one customer.
 
-Ans: SELECT
+-- Q21. HIGHEST SPENDING CUSTOMER
+
+SELECT
     c.customer_id,
     c.customer_name,
     SUM(oi.line_sales) AS total_revenue
@@ -522,46 +452,44 @@ GROUP BY c.customer_id, c.customer_name
 ORDER BY total_revenue DESC
 LIMIT 1;
 
-Q22. Customer Count by Region
-Write an SQL query to calculate the number of unique customers in each region.
 
-Conditions:
-- Use the customers table.
-- Display region and total customers.
-- Count each customer only once.
-- Sort from highest to lowest customer count.
-Ans: SELECT
-    customers.region,
-    COUNT(DISTINCT customers.customer_id) AS total_customer
-FROM customers
-GROUP BY customers.region
-ORDER BY total_customer DESC;
+-- Q22. CUSTOMER COUNT BY REGION
 
-Q23 - Total Revenue by Sales Channel
-Write an SQL query to calculate total revenue generated by each sales channel.
+SELECT
+    c.region,
+    COUNT(DISTINCT c.customer_id) AS total_customers
+FROM customers c
+GROUP BY c.region
+ORDER BY total_customers DESC;
 
-Conditions:
-- Include Shipped, Processing and Delivered orders.
-- Exclude Cancelled and Returned orders.
-- Display sales channel and total revenue.
-- Sort revenue from highest to lowest.
 
-Answer : SELECT
+-- Q23. TOTAL REVENUE BY SALES CHANNEL
+
+SELECT
+    o.sales_channel,
+    SUM(oi.line_sales) AS total_revenue
+FROM orders o
+JOIN order_items oi
+    ON o.order_id = oi.order_id
+WHERE o.order_status IN ('Shipped', 'Processing', 'Delivered')
+GROUP BY o.sales_channel
+ORDER BY total_revenue DESC;
+
+
+-- Q24. TOTAL ORDERS BY SALES CHANNEL
+
+SELECT
     o.sales_channel,
     COUNT(DISTINCT o.order_id) AS total_orders
 FROM orders o
 WHERE o.order_status IN ('Shipped', 'Processing', 'Delivered')
 GROUP BY o.sales_channel
 ORDER BY total_orders DESC;
-Q25. Total Revenue by Payment Method
-Write an SQL query to calculate total revenue generated by each payment method.
 
-Conditions:
-- Include Shipped, Processing and Delivered orders.
-- Exclude Cancelled and Returned orders.
-- Display payment method and total revenue.
-- Sort revenue from highest to lowest
-Ans: SELECT
+
+-- Q25. TOTAL REVENUE BY PAYMENT METHOD
+
+SELECT
     o.payment_method,
     SUM(oi.line_sales) AS total_revenue
 FROM orders o
@@ -571,16 +499,10 @@ WHERE o.order_status IN ('Shipped', 'Processing', 'Delivered')
 GROUP BY o.payment_method
 ORDER BY total_revenue DESC;
 
-Q26. Monthly Revenue
-Write an SQL query to calculate total revenue for each month.
 
-Conditions:
-- Include Shipped, Processing and Delivered orders.
-- Exclude Cancelled and Returned orders.
-- Display month and total revenue.
-- Sort chronologically from earliest to latest month.
+-- Q26. MONTHLY REVENUE
 
-Ans: SELECT
+SELECT
     YEAR(o.order_date) AS order_year,
     MONTH(o.order_date) AS order_month,
     SUM(oi.line_sales) AS total_revenue
@@ -591,7 +513,10 @@ WHERE o.order_status IN ('Shipped', 'Processing', 'Delivered')
 GROUP BY YEAR(o.order_date), MONTH(o.order_date)
 ORDER BY order_year ASC, order_month ASC;
 
-Ans: SELECT
+
+-- Q27. MONTHLY PROFIT
+
+SELECT
     YEAR(o.order_date) AS order_year,
     MONTH(o.order_date) AS order_month,
     SUM(oi.line_profit) AS total_profit
@@ -602,17 +527,10 @@ WHERE o.order_status IN ('Shipped', 'Processing', 'Delivered')
 GROUP BY YEAR(o.order_date), MONTH(o.order_date)
 ORDER BY order_year ASC, order_month ASC;
 
-Q28. Monthly Profit Margin
-Write an SQL query to calculate profit margin percentage for each month.
 
-Conditions:
-- Include Shipped, Processing and Delivered orders.
-- Exclude Cancelled and Returned orders.
-- Display year, month and profit margin percentage.
-- Round the result to 2 decimal places.
-- Sort chronologically.
+-- Q28. MONTHLY PROFIT MARGIN
 
-Answer : SELECT
+SELECT
     YEAR(o.order_date) AS order_year,
     MONTH(o.order_date) AS order_month,
     ROUND(
@@ -626,15 +544,10 @@ WHERE o.order_status IN ('Shipped', 'Processing', 'Delivered')
 GROUP BY YEAR(o.order_date), MONTH(o.order_date)
 ORDER BY order_year ASC, order_month ASC;
 
-Q29. Revenue by Order Status
-Write an SQL query to calculate total revenue for each order status.
 
-Conditions:
-- Include all order statuses, including Cancelled and Returned.
-- Display order status and total revenue.
-- Sort revenue from highest to lowest.
+-- Q29. REVENUE BY ORDER STATUS
 
-Ans: SELECT
+SELECT
     o.order_status,
     SUM(oi.line_sales) AS total_revenue
 FROM orders o
@@ -643,15 +556,10 @@ JOIN order_items oi
 GROUP BY o.order_status
 ORDER BY total_revenue DESC;
 
-Q30. Revenue and Profit by Order Status
-Write an SQL query to calculate total revenue and total profit for each order status.
 
-Conditions:
-- Include all order statuses.
-- Display order status, total revenue and total profit.
-- Sort by total revenue from highest to lowest.
+-- Q30. REVENUE AND PROFIT BY ORDER STATUS
 
-Ans: SELECT
+SELECT
     o.order_status,
     SUM(oi.line_sales) AS total_revenue,
     SUM(oi.line_profit) AS total_profit
@@ -661,91 +569,43 @@ JOIN order_items oi
 GROUP BY o.order_status
 ORDER BY total_revenue DESC;
 
-Business Insights 
 
-Which product category generates the most revenue? 
-Answer : Electroncics
- Business recommendation: The business should focus on maintaining Electronics inventory 
- and identifying opportunities to increase sales in this category.
- 
- Which region generated the highest total profit
- Answer : West 
- Business recommendation: The company should study the West region's successful sales practices and consider applying them to other regions
- 
- Which customer segment generated the highest revenue
- Answer : Corporate 
- Business recommendation: The company should strengthen relationships with corporate customers and explore opportunities for repeat and bulk orders.
- 
- Which sales channel generated the highest revenue
- Answer : Marketplace
- Business recommendation: The company should strengthen its marketplace presence and explore ways to increase customer engagement and 
- sales through this channel.
- 
- Which payment method generated the highest revenue 
- Answer : UPI 
- Business recommendation: The company should continue supporting UPI payments and ensure a smooth payment experience for customers.
- 
- 
-Executive Summary – Key Business Findings 
+-- =====================================================
+-- BUSINESS INSIGHTS AND RECOMMENDATIONS
+-- =====================================================
 
-1. Electronics – Highest revenue product category.
-2. West – Highest-profit region.
-3. Corporate – Highest-revenue customer segment.
-4. Marketplace – Highest-revenue sales channel.
-5. UPI – Highest-revenue payment method.
+-- 1. Highest Revenue Product Category
+-- Insight: Electronics generated the highest revenue.
+-- Recommendation: Maintain sufficient Electronics inventory
+-- and identify opportunities to increase sales in this category.
+
+-- 2. Highest Profit Region
+-- Insight: West generated the highest total profit.
+-- Recommendation: Study the West region's successful sales
+-- practices and consider applying them to other regions.
+
+-- 3. Highest Revenue Customer Segment
+-- Insight: Corporate customers generated the highest revenue.
+-- Recommendation: Strengthen relationships with corporate
+-- customers and explore repeat and bulk order opportunities.
+
+-- 4. Highest Revenue Sales Channel
+-- Insight: Marketplace generated the highest revenue.
+-- Recommendation: Strengthen the marketplace presence and
+-- explore ways to increase customer engagement and sales.
+
+-- 5. Highest Revenue Payment Method
+-- Insight: UPI generated the highest revenue.
+-- Recommendation: Continue supporting UPI payments and ensure
+-- a smooth payment experience for customers.
 
 
- 
- 
- 
- 
- 
+-- =====================================================
+-- EXECUTIVE SUMMARY - KEY BUSINESS FINDINGS
+-- =====================================================
 
-
-
-
-
-
-
-
-
-
- 
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
- 
-
-
-
-
-
-
-
-
-
-
- 
- 
-
-
-
-
-
-
-
+-- 1. Electronics - Highest revenue product category.
+-- 2. West - Highest-profit region.
+-- 3. Corporate - Highest-revenue customer segment.
+-- 4. Marketplace - Highest-revenue sales channel.
+-- 5. UPI - Highest-revenue payment method.
